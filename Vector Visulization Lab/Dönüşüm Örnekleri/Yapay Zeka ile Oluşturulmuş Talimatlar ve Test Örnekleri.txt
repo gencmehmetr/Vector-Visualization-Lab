@@ -1,0 +1,39 @@
+# Vector Visualization Lab
+
+Bu proje, lineer cebirdeki matris dönüşümlerinin (ölçekleme, döndürme, yansıtma) 2 boyutlu uzayda vektörler üzerindeki etkilerini görselleştirmek ve doğrulamak amacıyla Python ile geliştirilmiş bir komut satırı aracıdır.
+
+# Kurulum ve Çalıştırma
+Projeyi çalıştırmak için bilgisayarınızda Python ve gerekli kütüphanelerin (NumPy, Matplotlib) yüklü olması gerekmektedir.
+
+1. Dosyaları bilgisayarınıza indirin veya klonlayın.
+2. Terminal (veya komut satırı) üzerinden projenin bulunduğu dizine gidin.
+3. Gerekli kütüphaneleri kurmak için: `pip install numpy matplotlib`
+4. Programı başlatmak için ana dosyayı çalıştırın
+5. Birim çember ve trigonometrik vektörleri görmek için Birim Çember i çalıştırın
+
+---
+
+#Doğrulama Testleri
+
+Programın matematiksel olarak doğru çalıştığını kanıtlayan 5 farklı test senaryosu aşağıdadır:
+
+1. **Test 1 - X Eksenine Göre Yansıma:** 
+   * Girdi: Vektör(4, 5)
+   * Beklenen Çıktı: (4, -5)
+   * Program Çıktısı: Başarılı. Y bileşeninin işareti değişti.
+2. **Test 2 - Y Eksenine Göre Yansıma:**
+   * Girdi: Vektör(4, 5)
+   * Beklenen Çıktı: (-4, 5)
+   * Program Çıktısı: Başarılı. X bileşeninin işareti değişti.
+3. **Test 3 - Ölçekleme:**
+   * Girdi: Vektör(2, 2) | Katsayılar: kx=3, ky=0.5
+   * Beklenen Çıktı: (6, 1)
+   * Program Çıktısı: Başarılı. Yeni uzunluk doğru hesaplandı.
+4. **Test 4 - 90 Derece Döndürme:**
+   * Girdi: Vektör(1, 0) (X ekseni üzerinde)
+   * Beklenen Çıktı: (0, 1) (Y ekseni üzerine çıkmalı)
+   * Program Çıktısı: Başarılı. Cos(90)=0 ve Sin(90)=1 kuralları işledi.
+5. **Test 5 - Birim Çember Trigonometrisi:**
+   * Girdi: r=1, Açı=30 derece
+   * Beklenen Çıktı: X = 0.866, Y = 0.500
+   * Program Çıktısı: Başarılı.
